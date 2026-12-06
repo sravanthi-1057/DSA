@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sravanthi-1057/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
