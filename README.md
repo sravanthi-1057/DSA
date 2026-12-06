@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/sravanthi-1057/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/sravanthi-1057/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sravanthi-1057/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/sravanthi-1057/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
 ## Union-Find
 |  |
 | ------- |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sravanthi-1057/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -38,8 +41,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
