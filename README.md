@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravanthi-1057/DSA/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/sravanthi-1057/DSA/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/sravanthi-1057/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sravanthi-1057/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sravanthi-1057/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/sravanthi-1057/DSA/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
