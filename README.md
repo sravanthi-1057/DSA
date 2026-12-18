@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/sravanthi-1057/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sravanthi-1057/DSA/tree/master/0268-missing-number) |
+| [1089-duplicate-zeros](https://github.com/sravanthi-1057/DSA/tree/master/1089-duplicate-zeros) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/sravanthi-1057/DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/sravanthi-1057/DSA/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/sravanthi-1057/DSA/tree/master/0189-rotate-array) |
+| [1089-duplicate-zeros](https://github.com/sravanthi-1057/DSA/tree/master/1089-duplicate-zeros) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sravanthi-1057/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
